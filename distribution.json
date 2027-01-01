@@ -32,8 +32,8 @@
               "name": "NeoForge (version.json)",
               "type": "VersionManifest",
               "artifact": {
-                "size": 21253,
-                "MD5": "97eb3e677b7526ff5926892c3c97e540",
+                "size": 21810,
+                "MD5": "dd6e0a757b264a3fa774e11a56a17a41",
                 "url": "https://raw.githubusercontent.com/louyou1/nebula-eclipse/main/repo/versions/1.21.1-neoforge-21.1.265/1.21.1-neoforge-21.1.265.json"
               }
             },
@@ -521,67 +521,826 @@
           ]
         },
         {
-          "id": "eclipse.neoforge:open-parties-and-claims-neoforge:1.21.1-0.33.0@jar",
-          "name": "open-parties-and-claims-neoforge-1.21.1-0.33.0",
+          "id": "eclipse.neoforge:aces_spell_utils:1.2.7.5-1.21.1@jar",
+          "name": "aces_spell_utils-1.2.7.5-1.21.1",
           "type": "ForgeMod",
           "artifact": {
-            "size": 1903256,
-            "url": "https://raw.githubusercontent.com/louyou1/nebula-eclipse/main/servers/eclipse-1.21.1/neoforgemods/required/open-parties-and-claims-neoforge-1.21.1-0.33.0.jar",
-            "MD5": "ac0441ce054b0c07cd76515283f7eab4"
+            "size": 401499,
+            "url": "https://raw.githubusercontent.com/louyou1/nebula-eclipse/main/servers/eclipse-1.21.1/neoforgemods/required/aces_spell_utils-1.2.7.5-1.21.1.jar",
+            "MD5": "54aaba4cb926e1a462e6a5758d575815"
           }
         },
         {
-          "id": "eclipse.neoforge:sophisticatedbackpacks:1.21.1-3.26.21.2249@jar",
-          "name": "sophisticatedbackpacks-1.21.1-3.26.21.2249",
+          "id": "eclipse.neoforge:alexscaves:2.0.10@jar",
+          "name": "alexscaves-2.0.10",
           "type": "ForgeMod",
           "artifact": {
-            "size": 1265683,
-            "url": "https://raw.githubusercontent.com/louyou1/nebula-eclipse/main/servers/eclipse-1.21.1/neoforgemods/optionalon/sophisticatedbackpacks-1.21.1-3.26.21.2249.jar",
-            "MD5": "31c71b2772449f01c130acad01fb60cf"
-          },
-          "required": {
-            "value": false
+            "size": 74900204,
+            "url": "https://raw.githubusercontent.com/louyou1/nebula-eclipse/main/servers/eclipse-1.21.1/neoforgemods/required/alexscaves-2.0.10.jar",
+            "MD5": "74665c33ea59098145597e1aee139526"
           }
         },
         {
-          "id": "eclipse.neoforge:sophisticatedcore:1.21.1-1.5.38.2484@jar",
-          "name": "sophisticatedcore-1.21.1-1.5.38.2484",
+          "id": "eclipse.neoforge:apothicattributes:1.21.1-2.11.0@jar",
+          "name": "ApothicAttributes-1.21.1-2.11.0",
           "type": "ForgeMod",
           "artifact": {
-            "size": 1855172,
-            "url": "https://raw.githubusercontent.com/louyou1/nebula-eclipse/main/servers/eclipse-1.21.1/neoforgemods/optionalon/sophisticatedcore-1.21.1-1.5.38.2484.jar",
-            "MD5": "aca33a21c6d78126ac3ddc57cf73cb60"
-          },
-          "required": {
-            "value": false
+            "size": 319609,
+            "url": "https://raw.githubusercontent.com/louyou1/nebula-eclipse/main/servers/eclipse-1.21.1/neoforgemods/required/ApothicAttributes-1.21.1-2.11.0.jar",
+            "MD5": "9a7d9280ee6795cfccedd5393041a9d7"
           }
         },
         {
-          "id": "eclipse.neoforge:justzoom_neoforge_3.1.0_mc:1.21.1@jar",
-          "name": "justzoom_neoforge_3.1.0_MC_1.21.1",
+          "id": "eclipse.neoforge:architectury:13.0.11-neoforge@jar",
+          "name": "architectury-13.0.11-neoforge",
           "type": "ForgeMod",
           "artifact": {
-            "size": 168109,
-            "url": "https://raw.githubusercontent.com/louyou1/nebula-eclipse/main/servers/eclipse-1.21.1/neoforgemods/optionaloff/justzoom_neoforge_3.1.0_MC_1.21.1.jar",
-            "MD5": "8aa471f97d4be399e8eca013f3cf3766"
-          },
-          "required": {
-            "value": false,
-            "def": false
+            "size": 584734,
+            "url": "https://raw.githubusercontent.com/louyou1/nebula-eclipse/main/servers/eclipse-1.21.1/neoforgemods/required/architectury-13.0.11-neoforge.jar",
+            "MD5": "aefbea361809755c331126bcff6e6d3e"
           }
         },
         {
-          "id": "eclipse.neoforge:konkrete_neoforge_1.9.9_mc:1.21@jar",
-          "name": "konkrete_neoforge_1.9.9_MC_1.21",
+          "id": "eclipse.neoforge:armourersworkshop-forge:1.21.1-3.4.0-beta.2@jar",
+          "name": "armourersworkshop-forge-1.21.1-3.4.0-beta.2",
           "type": "ForgeMod",
           "artifact": {
-            "size": 618842,
-            "url": "https://raw.githubusercontent.com/louyou1/nebula-eclipse/main/servers/eclipse-1.21.1/neoforgemods/optionaloff/konkrete_neoforge_1.9.9_MC_1.21.jar",
-            "MD5": "6e77d08299ea1ec7756a299263bc469b"
-          },
-          "required": {
-            "value": false,
-            "def": false
+            "size": 6522937,
+            "url": "https://raw.githubusercontent.com/louyou1/nebula-eclipse/main/servers/eclipse-1.21.1/neoforgemods/required/armourersworkshop-forge-1.21.1-3.4.0-beta.2.jar",
+            "MD5": "de746e797c546b33ac3fe1d734ff9f56"
+          }
+        },
+        {
+          "id": "eclipse.neoforge:azurelib-neo:1.21.1-3.2.2@jar",
+          "name": "azurelib-neo-1.21.1-3.2.2",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 1113095,
+            "url": "https://raw.githubusercontent.com/louyou1/nebula-eclipse/main/servers/eclipse-1.21.1/neoforgemods/required/azurelib-neo-1.21.1-3.2.2.jar",
+            "MD5": "082684562186e41352aef1a9e7383519"
+          }
+        },
+        {
+          "id": "eclipse.neoforge:better-treechop:2.1.0-1.21.1-neoforge@jar",
+          "name": "better-treechop-2.1.0-1.21.1-neoforge",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 207465,
+            "url": "https://raw.githubusercontent.com/louyou1/nebula-eclipse/main/servers/eclipse-1.21.1/neoforgemods/required/better-treechop-2.1.0-1.21.1-neoforge.jar",
+            "MD5": "c987791a3a2d9b8a09ebc8246e7826d4"
+          }
+        },
+        {
+          "id": "eclipse.neoforge:biomesoplenty-neoforge:1.21.1-21.1.0.14@jar",
+          "name": "BiomesOPlenty-neoforge-1.21.1-21.1.0.14",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 22338157,
+            "url": "https://raw.githubusercontent.com/louyou1/nebula-eclipse/main/servers/eclipse-1.21.1/neoforgemods/required/BiomesOPlenty-neoforge-1.21.1-21.1.0.14.jar",
+            "MD5": "abb725a66aaac6c9ed4b93db25380aa8"
+          }
+        },
+        {
+          "id": "eclipse.neoforge:cdmoveset:2.0-neoforge1.21.1@jar",
+          "name": "cdmoveset-2.0-neoforge1.21.1",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 19207503,
+            "url": "https://raw.githubusercontent.com/louyou1/nebula-eclipse/main/servers/eclipse-1.21.1/neoforgemods/required/cdmoveset-2.0-neoforge1.21.1.jar",
+            "MD5": "eb4864eaf7c56432ccd1a67e7669e14c"
+          }
+        },
+        {
+          "id": "eclipse.neoforge:citadel:1.21.1-2.7.6@jar",
+          "name": "citadel-1.21.1-2.7.6",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 3028943,
+            "url": "https://raw.githubusercontent.com/louyou1/nebula-eclipse/main/servers/eclipse-1.21.1/neoforgemods/required/citadel-1.21.1-2.7.6.jar",
+            "MD5": "f489330f610335c782c61ce8815b16f1"
+          }
+        },
+        {
+          "id": "eclipse.neoforge:citadel:2.7.1-1.21.1@jar",
+          "name": "citadel-2.7.1-1.21.1",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 3033076,
+            "url": "https://raw.githubusercontent.com/louyou1/nebula-eclipse/main/servers/eclipse-1.21.1/neoforgemods/required/citadel-2.7.1-1.21.1.jar",
+            "MD5": "a7149a48de4bf66d66e2cbaf21ba717d"
+          }
+        },
+        {
+          "id": "eclipse.neoforge:cloth-config:15.0.140-neoforge@jar",
+          "name": "cloth-config-15.0.140-neoforge",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 1163890,
+            "url": "https://raw.githubusercontent.com/louyou1/nebula-eclipse/main/servers/eclipse-1.21.1/neoforgemods/required/cloth-config-15.0.140-neoforge.jar",
+            "MD5": "4c3757160403fcccb8ad468c2ea22862"
+          }
+        },
+        {
+          "id": "eclipse.neoforge:cobweb-neoforge:1.21-1.4.0@jar",
+          "name": "cobweb-neoforge-1.21-1.4.0",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 410948,
+            "url": "https://raw.githubusercontent.com/louyou1/nebula-eclipse/main/servers/eclipse-1.21.1/neoforgemods/required/cobweb-neoforge-1.21-1.4.0.jar",
+            "MD5": "aee8bce82e07a30a576a46db6ab2c609"
+          }
+        },
+        {
+          "id": "eclipse.neoforge:combatevolution:2.3.3.1-NeoForge-1.21.1@jar",
+          "name": "CombatEvolution-2.3.3.1-NeoForge-1.21.1",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 3193004,
+            "url": "https://raw.githubusercontent.com/louyou1/nebula-eclipse/main/servers/eclipse-1.21.1/neoforgemods/required/CombatEvolution-2.3.3.1-NeoForge-1.21.1.jar",
+            "MD5": "570e682eda7b7cdc5643bf69f18c1295"
+          }
+        },
+        {
+          "id": "eclipse.neoforge:corgilib-neoforge:1.21.1-5.0.0.10@jar",
+          "name": "Corgilib-NeoForge-1.21.1-5.0.0.10",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 309788,
+            "url": "https://raw.githubusercontent.com/louyou1/nebula-eclipse/main/servers/eclipse-1.21.1/neoforgemods/required/Corgilib-NeoForge-1.21.1-5.0.0.10.jar",
+            "MD5": "02d1159db305c7d11d98031093331441"
+          }
+        },
+        {
+          "id": "eclipse.neoforge:craftedcore:5.8.2@jar",
+          "name": "craftedcore-5.8.2",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 780543,
+            "url": "https://raw.githubusercontent.com/louyou1/nebula-eclipse/main/servers/eclipse-1.21.1/neoforgemods/required/craftedcore-5.8.2.jar",
+            "MD5": "87a7406e504e3daecaff0974bf1eb537"
+          }
+        },
+        {
+          "id": "eclipse.neoforge:create:1.21.1-6.0.10@jar",
+          "name": "create-1.21.1-6.0.10",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 19123767,
+            "url": "https://raw.githubusercontent.com/louyou1/nebula-eclipse/main/servers/eclipse-1.21.1/neoforgemods/required/create-1.21.1-6.0.10.jar",
+            "MD5": "179189c52b45a469e683570be4e77188"
+          }
+        },
+        {
+          "id": "eclipse.neoforge:creativecore_neoforge_v2.13.51_mc1.21.1:1.0.0@jar",
+          "name": "CreativeCore_NEOFORGE_v2.13.51_mc1.21.1",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 1236490,
+            "url": "https://raw.githubusercontent.com/louyou1/nebula-eclipse/main/servers/eclipse-1.21.1/neoforgemods/required/CreativeCore_NEOFORGE_v2.13.51_mc1.21.1.jar",
+            "MD5": "852ea4400c238011173e8251896e6bdc"
+          }
+        },
+        {
+          "id": "eclipse.neoforge:curios-neoforge:9.5.1+1.21.1@jar",
+          "name": "curios-neoforge-9.5.1+1.21.1",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 410690,
+            "url": "https://raw.githubusercontent.com/louyou1/nebula-eclipse/main/servers/eclipse-1.21.1/neoforgemods/required/curios-neoforge-9.5.1+1.21.1.jar",
+            "MD5": "e8f0a3574264bb202c153b90293dc84c"
+          }
+        },
+        {
+          "id": "eclipse.neoforge:customnpcs-unofficial-neoforge:1.21.1.20251230@jar",
+          "name": "CustomNPCs-Unofficial-NeoForge-1.21.1.20251230",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 10789250,
+            "url": "https://raw.githubusercontent.com/louyou1/nebula-eclipse/main/servers/eclipse-1.21.1/neoforgemods/required/CustomNPCs-Unofficial-NeoForge-1.21.1.20251230.jar",
+            "MD5": "34f52ed3b674bb956b7a0d7f6967c00f"
+          }
+        },
+        {
+          "id": "eclipse.neoforge:dustydecorations-neoforge-1.21.1:2.3.2@jar",
+          "name": "dustydecorations-neoforge+1.21.1-2.3.2",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 3082988,
+            "url": "https://raw.githubusercontent.com/louyou1/nebula-eclipse/main/servers/eclipse-1.21.1/neoforgemods/required/dustydecorations-neoforge+1.21.1-2.3.2.jar",
+            "MD5": "138aca21137d486d2c4f40fc0be5cba8"
+          }
+        },
+        {
+          "id": "eclipse.neoforge:eclipse:1.0.0@jar",
+          "name": "Eclipse",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 55344528,
+            "url": "https://raw.githubusercontent.com/louyou1/nebula-eclipse/main/servers/eclipse-1.21.1/neoforgemods/required/Eclipse.jar",
+            "MD5": "65de6c07833eff4e4c8d4786594e9a12"
+          }
+        },
+        {
+          "id": "eclipse.neoforge:efiscompat:3.1.0@jar",
+          "name": "efiscompat-3.1.0",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 291013,
+            "url": "https://raw.githubusercontent.com/louyou1/nebula-eclipse/main/servers/eclipse-1.21.1/neoforgemods/required/efiscompat-3.1.0.jar",
+            "MD5": "98e3ce898cdac1d35578054c61764f64"
+          }
+        },
+        {
+          "id": "eclipse.neoforge:embeddium:1.0.15+mc1.21.1@jar",
+          "name": "embeddium-1.0.15+mc1.21.1",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 1048745,
+            "url": "https://raw.githubusercontent.com/louyou1/nebula-eclipse/main/servers/eclipse-1.21.1/neoforgemods/required/embeddium-1.0.15+mc1.21.1.jar",
+            "MD5": "55d23daccc9bf63447a4cb10e3c21db1"
+          }
+        },
+        {
+          "id": "eclipse.neoforge:emotecraft-for-mc1.21.1:2.4.12-neoforge@jar",
+          "name": "emotecraft-for-MC1.21.1-2.4.12-neoforge",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 861829,
+            "url": "https://raw.githubusercontent.com/louyou1/nebula-eclipse/main/servers/eclipse-1.21.1/neoforgemods/required/emotecraft-for-MC1.21.1-2.4.12-neoforge.jar",
+            "MD5": "c4840725c74865e2ba95807396c66a4f"
+          }
+        },
+        {
+          "id": "eclipse.neoforge:epic-fight:21.18.0-mc1.21.1-neoforge@jar",
+          "name": "epic-fight-21.18.0-mc1.21.1-neoforge",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 9094263,
+            "url": "https://raw.githubusercontent.com/louyou1/nebula-eclipse/main/servers/eclipse-1.21.1/neoforgemods/required/epic-fight-21.18.0-mc1.21.1-neoforge.jar",
+            "MD5": "16f6cbf4ee4d13ab798a41d1d8b955d1"
+          }
+        },
+        {
+          "id": "eclipse.neoforge:epic-fight-dawn-day-21.17.1.2.1-mc1.21.1-neoforge:1.0.0@jar",
+          "name": "epic-fight-dawn-day-21.17.1.2.1-mc1.21.1-neoforge",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 31594443,
+            "url": "https://raw.githubusercontent.com/louyou1/nebula-eclipse/main/servers/eclipse-1.21.1/neoforgemods/required/epic-fight-dawn-day-21.17.1.2.1-mc1.21.1-neoforge.jar",
+            "MD5": "d9b77d9df17f0e84aae6138ea5168592"
+          }
+        },
+        {
+          "id": "eclipse.neoforge:epic-knights:1.21.1-neoforge-10.17@jar",
+          "name": "epic-knights-1.21.1-neoforge-10.17",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 2818926,
+            "url": "https://raw.githubusercontent.com/louyou1/nebula-eclipse/main/servers/eclipse-1.21.1/neoforgemods/required/epic-knights-1.21.1-neoforge-10.17.jar",
+            "MD5": "d994a59912cd52eafc6a55be13052276"
+          }
+        },
+        {
+          "id": "eclipse.neoforge:epic-knights-addon:2.5-1.21.1-neoforge@jar",
+          "name": "epic-knights-addon-2.5-1.21.1-neoforge",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 2190328,
+            "url": "https://raw.githubusercontent.com/louyou1/nebula-eclipse/main/servers/eclipse-1.21.1/neoforgemods/required/epic-knights-addon-2.5-1.21.1-neoforge.jar",
+            "MD5": "f6b17318d3ed19d04054508e9d9e117b"
+          }
+        },
+        {
+          "id": "eclipse.neoforge:epic-parcool:21.1.0-mc1.21.1-neoforge@jar",
+          "name": "epic-parcool-21.1.0-mc1.21.1-neoforge",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 401240,
+            "url": "https://raw.githubusercontent.com/louyou1/nebula-eclipse/main/servers/eclipse-1.21.1/neoforgemods/required/epic-parcool-21.1.0-mc1.21.1-neoforge.jar",
+            "MD5": "d41a239365a0073b898d9fbf3aaef055"
+          }
+        },
+        {
+          "id": "eclipse.neoforge:epicfightcompat:1.2.0-mc1.21.1-neoforge@jar",
+          "name": "epicfightcompat-1.2.0-mc1.21.1-neoforge",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 203622,
+            "url": "https://raw.githubusercontent.com/louyou1/nebula-eclipse/main/servers/eclipse-1.21.1/neoforgemods/required/epicfightcompat-1.2.0-mc1.21.1-neoforge.jar",
+            "MD5": "35234d74a206c413188e96ea6326608a"
+          }
+        },
+        {
+          "id": "eclipse.neoforge:epicfightpehkuiincompatibilityfix:1.0.2@jar",
+          "name": "epicfightpehkuiincompatibilityfix-1.0.2",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 6340,
+            "url": "https://raw.githubusercontent.com/louyou1/nebula-eclipse/main/servers/eclipse-1.21.1/neoforgemods/required/epicfightpehkuiincompatibilityfix-1.0.2.jar",
+            "MD5": "1e7a88f38f9f9cd697b17aaab20590e6"
+          }
+        },
+        {
+          "id": "eclipse.neoforge:epicfight_awaken:1.2.8-neoforge-1.21.1@jar",
+          "name": "epicfight_awaken-1.2.8-neoforge-1.21.1",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 5766671,
+            "url": "https://raw.githubusercontent.com/louyou1/nebula-eclipse/main/servers/eclipse-1.21.1/neoforgemods/required/epicfight_awaken-1.2.8-neoforge-1.21.1.jar",
+            "MD5": "bca2124e94a83a50a9bdddb5d3700b0e"
+          }
+        },
+        {
+          "id": "eclipse.neoforge:fantasy-armor:1.3-1.21.1-neoforge@jar",
+          "name": "fantasy-armor-1.3-1.21.1-neoforge",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 580554,
+            "url": "https://raw.githubusercontent.com/louyou1/nebula-eclipse/main/servers/eclipse-1.21.1/neoforgemods/required/fantasy-armor-1.3-1.21.1-neoforge.jar",
+            "MD5": "d01f81ff5654f5825cc3069d1948bf44"
+          }
+        },
+        {
+          "id": "eclipse.neoforge:fantasy-armor-arm-fix:0.1.0@jar",
+          "name": "fantasy-armor-arm-fix-0.1.0",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 3170,
+            "url": "https://raw.githubusercontent.com/louyou1/nebula-eclipse/main/servers/eclipse-1.21.1/neoforgemods/required/fantasy-armor-arm-fix-0.1.0.jar",
+            "MD5": "c1c9dca0e244edb811403de04a833a70"
+          }
+        },
+        {
+          "id": "eclipse.neoforge:fantasy-weapons:1.0-1.21.1-neoforge@jar",
+          "name": "fantasy-weapons-1.0-1.21.1-neoforge",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 241315,
+            "url": "https://raw.githubusercontent.com/louyou1/nebula-eclipse/main/servers/eclipse-1.21.1/neoforgemods/required/fantasy-weapons-1.0-1.21.1-neoforge.jar",
+            "MD5": "6fa1d29c1253a6d86018d878cab7f4c7"
+          }
+        },
+        {
+          "id": "eclipse.neoforge:fantasy-weapons-epicfight:1.0.1@jar",
+          "name": "fantasy-weapons-epicfight-1.0.1",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 1220908,
+            "url": "https://raw.githubusercontent.com/louyou1/nebula-eclipse/main/servers/eclipse-1.21.1/neoforgemods/required/fantasy-weapons-epicfight-1.0.1.jar",
+            "MD5": "152373e552be5418f4044bbfe2ad7491"
+          }
+        },
+        {
+          "id": "eclipse.neoforge:farmersdelight:1.21.1-1.3.4@jar",
+          "name": "FarmersDelight-1.21.1-1.3.4",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 3160490,
+            "url": "https://raw.githubusercontent.com/louyou1/nebula-eclipse/main/servers/eclipse-1.21.1/neoforgemods/required/FarmersDelight-1.21.1-1.3.4.jar",
+            "MD5": "588f140d2c343e9029dc30f10b73fdd4"
+          }
+        },
+        {
+          "id": "eclipse.neoforge:framework-neoforge:1.21.1-0.13.11@jar",
+          "name": "framework-neoforge-1.21.1-0.13.11",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 387334,
+            "url": "https://raw.githubusercontent.com/louyou1/nebula-eclipse/main/servers/eclipse-1.21.1/neoforgemods/required/framework-neoforge-1.21.1-0.13.11.jar",
+            "MD5": "06f94f31d9e0b59c8b42a5b0df7013d6"
+          }
+        },
+        {
+          "id": "eclipse.neoforge:gametechbcs_spellbooks:3.0.0-1.21.1@jar",
+          "name": "gametechbcs_spellbooks-3.0.0-1.21.1",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 1689146,
+            "url": "https://raw.githubusercontent.com/louyou1/nebula-eclipse/main/servers/eclipse-1.21.1/neoforgemods/required/gametechbcs_spellbooks-3.0.0-1.21.1.jar",
+            "MD5": "fd54dbb5bf050cfdb52d423b4c663a1a"
+          }
+        },
+        {
+          "id": "eclipse.neoforge:geckolib-neoforge:1.21.1-4.9.3@jar",
+          "name": "geckolib-neoforge-1.21.1-4.9.3",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 634531,
+            "url": "https://raw.githubusercontent.com/louyou1/nebula-eclipse/main/servers/eclipse-1.21.1/neoforgemods/required/geckolib-neoforge-1.21.1-4.9.3.jar",
+            "MD5": "ddb8a5ef680c3a1df09ef98dc8b7c116"
+          }
+        },
+        {
+          "id": "eclipse.neoforge:glitchcore-neoforge:1.21.1-2.1.0.2@jar",
+          "name": "GlitchCore-neoforge-1.21.1-2.1.0.2",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 90717,
+            "url": "https://raw.githubusercontent.com/louyou1/nebula-eclipse/main/servers/eclipse-1.21.1/neoforgemods/required/GlitchCore-neoforge-1.21.1-2.1.0.2.jar",
+            "MD5": "3bdf763d2461aa2731ed3515e0761d2f"
+          }
+        },
+        {
+          "id": "eclipse.neoforge:gtbcs_geomancy_plus:1.1.0-1.21.1@jar",
+          "name": "gtbcs_geomancy_plus-1.1.0-1.21.1",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 475333,
+            "url": "https://raw.githubusercontent.com/louyou1/nebula-eclipse/main/servers/eclipse-1.21.1/neoforgemods/required/gtbcs_geomancy_plus-1.1.0-1.21.1.jar",
+            "MD5": "b1b453497d068fbce5d9210d7d556158"
+          }
+        },
+        {
+          "id": "eclipse.neoforge:gtbcs_spell_lib:2.2.0-1.21.1@jar",
+          "name": "gtbcs_spell_lib-2.2.0-1.21.1",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 308353,
+            "url": "https://raw.githubusercontent.com/louyou1/nebula-eclipse/main/servers/eclipse-1.21.1/neoforgemods/required/gtbcs_spell_lib-2.2.0-1.21.1.jar",
+            "MD5": "033ae0e04ffa6cd419ddb068d9f9c9fc"
+          }
+        },
+        {
+          "id": "eclipse.neoforge:hiddennames:1.21.0-1.0.6@jar",
+          "name": "hiddennames-1.21.0-1.0.6",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 48056,
+            "url": "https://raw.githubusercontent.com/louyou1/nebula-eclipse/main/servers/eclipse-1.21.1/neoforgemods/required/hiddennames-1.21.0-1.0.6.jar",
+            "MD5": "54e7cc9d40cc6bcb6117b1b744f705de"
+          }
+        },
+        {
+          "id": "eclipse.neoforge:invocore:1.21.1-5.2.4@jar",
+          "name": "invocore-1.21.1-5.2.4",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 68011,
+            "url": "https://raw.githubusercontent.com/louyou1/nebula-eclipse/main/servers/eclipse-1.21.1/neoforgemods/required/invocore-1.21.1-5.2.4.jar",
+            "MD5": "6f697c24af35f9a780e4e804c46bb9fb"
+          }
+        },
+        {
+          "id": "eclipse.neoforge:irons_lib:1.21.1-2.3.0@jar",
+          "name": "irons_lib-1.21.1-2.3.0",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 481888,
+            "url": "https://raw.githubusercontent.com/louyou1/nebula-eclipse/main/servers/eclipse-1.21.1/neoforgemods/required/irons_lib-1.21.1-2.3.0.jar",
+            "MD5": "b44cdeb12dd707a75a5c3092ab0659fb"
+          }
+        },
+        {
+          "id": "eclipse.neoforge:irons_spellbooks:1.21.1-3.16.3@jar",
+          "name": "irons_spellbooks-1.21.1-3.16.3",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 13890046,
+            "url": "https://raw.githubusercontent.com/louyou1/nebula-eclipse/main/servers/eclipse-1.21.1/neoforgemods/required/irons_spellbooks-1.21.1-3.16.3.jar",
+            "MD5": "6acfdbb1557d9ecbf71d0730090d51e4"
+          }
+        },
+        {
+          "id": "eclipse.neoforge:lionfishapi:3.1@jar",
+          "name": "lionfishapi-3.1",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 91596,
+            "url": "https://raw.githubusercontent.com/louyou1/nebula-eclipse/main/servers/eclipse-1.21.1/neoforgemods/required/lionfishapi-3.1.jar",
+            "MD5": "6103fe4848d0f8289431a0b307efc444"
+          }
+        },
+        {
+          "id": "eclipse.neoforge:l_ender-s-cataclysm:1.21.1-3.33@jar",
+          "name": "L_Ender's Cataclysm 1.21.1-3.33",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 73375667,
+            "url": "https://raw.githubusercontent.com/louyou1/nebula-eclipse/main/servers/eclipse-1.21.1/neoforgemods/required/L_Ender's%20Cataclysm%201.21.1-3.33.jar",
+            "MD5": "b1ae1220c6e80c5d64d08857e9817939"
+          }
+        },
+        {
+          "id": "eclipse.neoforge:magic_vibe_decorations:4.0.0-neoforge-1.21.1@jar",
+          "name": "magic_vibe_decorations-4.0.0-neoforge-1.21.1",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 1233398,
+            "url": "https://raw.githubusercontent.com/louyou1/nebula-eclipse/main/servers/eclipse-1.21.1/neoforgemods/required/magic_vibe_decorations-4.0.0-neoforge-1.21.1.jar",
+            "MD5": "47b6daaacda9eef52569dc6dd2fc6be4"
+          }
+        },
+        {
+          "id": "eclipse.neoforge:monsterspellbooks:0.0.16.3@jar",
+          "name": "monsterspellbooks-0.0.16.3",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 3738781,
+            "url": "https://raw.githubusercontent.com/louyou1/nebula-eclipse/main/servers/eclipse-1.21.1/neoforgemods/required/monsterspellbooks-0.0.16.3.jar",
+            "MD5": "4d812b5a596d40a950277d90ba5bf72d"
+          }
+        },
+        {
+          "id": "eclipse.neoforge:mowziesmobs:1.21.1-1.8.2@jar",
+          "name": "mowziesmobs-1.21.1-1.8.2",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 36042925,
+            "url": "https://raw.githubusercontent.com/louyou1/nebula-eclipse/main/servers/eclipse-1.21.1/neoforgemods/required/mowziesmobs-1.21.1-1.8.2.jar",
+            "MD5": "5ca87731e5c0b4834a4a2e9a435a5cac"
+          }
+        },
+        {
+          "id": "eclipse.neoforge:neoculus-mc1.21.1:1.8.7@jar",
+          "name": "neoculus-mc1.21.1-1.8.7",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 2799219,
+            "url": "https://raw.githubusercontent.com/louyou1/nebula-eclipse/main/servers/eclipse-1.21.1/neoforgemods/required/neoculus-mc1.21.1-1.8.7.jar",
+            "MD5": "81faed9f91d6d588114d188d8b34ba0b"
+          }
+        },
+        {
+          "id": "eclipse.neoforge:oh-the-biomes-weve-gone-neoforge:2.6.3@jar",
+          "name": "Oh-The-Biomes-Weve-Gone-NeoForge-2.6.3",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 20493453,
+            "url": "https://raw.githubusercontent.com/louyou1/nebula-eclipse/main/servers/eclipse-1.21.1/neoforgemods/required/Oh-The-Biomes-Weve-Gone-NeoForge-2.6.3.jar",
+            "MD5": "22ecb32ea8095cb929991f8c7b690a26"
+          }
+        },
+        {
+          "id": "eclipse.neoforge:oh-the-trees-youll-grow-neoforge:1.21.1-5.3.5@jar",
+          "name": "Oh-The-Trees-Youll-Grow-neoforge-1.21.1-5.3.5",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 173921,
+            "url": "https://raw.githubusercontent.com/louyou1/nebula-eclipse/main/servers/eclipse-1.21.1/neoforgemods/required/Oh-The-Trees-Youll-Grow-neoforge-1.21.1-5.3.5.jar",
+            "MD5": "3bfa61e5a658a36ebb0808ec80e4ab8e"
+          }
+        },
+        {
+          "id": "eclipse.neoforge:parcool:1.21.1-4.0.2.0@jar",
+          "name": "ParCool-1.21.1-4.0.2.0",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 1265497,
+            "url": "https://raw.githubusercontent.com/louyou1/nebula-eclipse/main/servers/eclipse-1.21.1/neoforgemods/required/ParCool-1.21.1-4.0.2.0.jar",
+            "MD5": "28cfa616ab55e33e539e3c387f186c5d"
+          }
+        },
+        {
+          "id": "eclipse.neoforge:pehkui:3.8.3+1.21-neoforge@jar",
+          "name": "Pehkui-3.8.3+1.21-neoforge",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 507568,
+            "url": "https://raw.githubusercontent.com/louyou1/nebula-eclipse/main/servers/eclipse-1.21.1/neoforgemods/required/Pehkui-3.8.3+1.21-neoforge.jar",
+            "MD5": "e7aa528c6ba9fe1df3b7e54cdc867a7e"
+          }
+        },
+        {
+          "id": "eclipse.neoforge:placebo:1.21.1-9.9.4@jar",
+          "name": "Placebo-1.21.1-9.9.4",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 326063,
+            "url": "https://raw.githubusercontent.com/louyou1/nebula-eclipse/main/servers/eclipse-1.21.1/neoforgemods/required/Placebo-1.21.1-9.9.4.jar",
+            "MD5": "aa28b32050534747dab7fa167e443c1a"
+          }
+        },
+        {
+          "id": "eclipse.neoforge:player-animation-lib-forge:2.0.4+1.21.1@jar",
+          "name": "player-animation-lib-forge-2.0.4+1.21.1",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 203149,
+            "url": "https://raw.githubusercontent.com/louyou1/nebula-eclipse/main/servers/eclipse-1.21.1/neoforgemods/required/player-animation-lib-forge-2.0.4+1.21.1.jar",
+            "MD5": "ecb81c9479605db12a77bea774b88406"
+          }
+        },
+        {
+          "id": "eclipse.neoforge:prometheus-neoforge:1.21.1-1.2.5@jar",
+          "name": "prometheus-neoforge-1.21.1-1.2.5",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 1056163,
+            "url": "https://raw.githubusercontent.com/louyou1/nebula-eclipse/main/servers/eclipse-1.21.1/neoforgemods/required/prometheus-neoforge-1.21.1-1.2.5.jar",
+            "MD5": "2c84801aa50219481acee0edb8eff3e9"
+          }
+        },
+        {
+          "id": "eclipse.neoforge:quick-skin-neoforge:1.21.1-5.1.0@jar",
+          "name": "Quick-Skin-NeoForge-1.21.1-5.1.0",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 6319880,
+            "url": "https://raw.githubusercontent.com/louyou1/nebula-eclipse/main/servers/eclipse-1.21.1/neoforgemods/required/Quick-Skin-NeoForge-1.21.1-5.1.0.jar",
+            "MD5": "c0876539d4f869cfcfbb6d66da511ff7"
+          }
+        },
+        {
+          "id": "eclipse.neoforge:refm:0.3.13-1.21.1@jar",
+          "name": "refm-0.3.13-1.21.1",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 2841260,
+            "url": "https://raw.githubusercontent.com/louyou1/nebula-eclipse/main/servers/eclipse-1.21.1/neoforgemods/required/refm-0.3.13-1.21.1.jar",
+            "MD5": "80ba90cf7aa4da1ccc4abe40d3d51061"
+          }
+        },
+        {
+          "id": "eclipse.neoforge:refurbished_furniture-neoforge:1.21.1-1.0.22@jar",
+          "name": "refurbished_furniture-neoforge-1.21.1-1.0.22",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 7133477,
+            "url": "https://raw.githubusercontent.com/louyou1/nebula-eclipse/main/servers/eclipse-1.21.1/neoforgemods/required/refurbished_furniture-neoforge-1.21.1-1.0.22.jar",
+            "MD5": "7379bc72b92f838949c073961dc72351"
+          }
+        },
+        {
+          "id": "eclipse.neoforge:remorphed:4.2@jar",
+          "name": "remorphed-4.2",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 94324,
+            "url": "https://raw.githubusercontent.com/louyou1/nebula-eclipse/main/servers/eclipse-1.21.1/neoforgemods/required/remorphed-4.2.jar",
+            "MD5": "8e321b64b8a2256f0ed4ef6d51ee28e7"
+          }
+        },
+        {
+          "id": "eclipse.neoforge:revive_me:1.21.1-5.10.2@jar",
+          "name": "revive_me-1.21.1-5.10.2",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 1362980,
+            "url": "https://raw.githubusercontent.com/louyou1/nebula-eclipse/main/servers/eclipse-1.21.1/neoforgemods/required/revive_me-1.21.1-5.10.2.jar",
+            "MD5": "e4b34f6ec924f0f2c3b18f8686793d6b"
+          }
+        },
+        {
+          "id": "eclipse.neoforge:rpg_backpacks:6.0.1-neoforge-1.21.1@jar",
+          "name": "rpg_backpacks-6.0.1-neoforge-1.21.1",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 75250,
+            "url": "https://raw.githubusercontent.com/louyou1/nebula-eclipse/main/servers/eclipse-1.21.1/neoforgemods/required/rpg_backpacks-6.0.1-neoforge-1.21.1.jar",
+            "MD5": "62fca9f316216b3f33e3b5707875fd37"
+          }
+        },
+        {
+          "id": "eclipse.neoforge:scgunsww1:1.0.1-r@jar",
+          "name": "scgunsww1-1.0.1-r",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 2118400,
+            "url": "https://raw.githubusercontent.com/louyou1/nebula-eclipse/main/servers/eclipse-1.21.1/neoforgemods/required/scgunsww1-1.0.1-r.jar",
+            "MD5": "bf6296c76b96b2e65d6cb42d4e92b5bd"
+          }
+        },
+        {
+          "id": "eclipse.neoforge:scorchedguns:1.5@jar",
+          "name": "ScorchedGuns-1.5",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 18972536,
+            "url": "https://raw.githubusercontent.com/louyou1/nebula-eclipse/main/servers/eclipse-1.21.1/neoforgemods/required/ScorchedGuns-1.5.jar",
+            "MD5": "5254d38bdfff84684fcce4d11016282f"
+          }
+        },
+        {
+          "id": "eclipse.neoforge:soul-fire-d-neoforge:1.21-6.1.0@jar",
+          "name": "soul-fire-d-neoforge-1.21-6.1.0",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 667319,
+            "url": "https://raw.githubusercontent.com/louyou1/nebula-eclipse/main/servers/eclipse-1.21.1/neoforgemods/required/soul-fire-d-neoforge-1.21-6.1.0.jar",
+            "MD5": "9725d461db6ad898bbe84cc4d2c45caf"
+          }
+        },
+        {
+          "id": "eclipse.neoforge:spartan_weaponry_unofficial:1.2.3-1.21.1@jar",
+          "name": "spartan_weaponry_unofficial-1.2.3-1.21.1",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 2873389,
+            "url": "https://raw.githubusercontent.com/louyou1/nebula-eclipse/main/servers/eclipse-1.21.1/neoforgemods/required/spartan_weaponry_unofficial-1.2.3-1.21.1.jar",
+            "MD5": "b3fccf6b4241a40690cd9b7cb6e7ff0a"
+          }
+        },
+        {
+          "id": "eclipse.neoforge:terrablender-neoforge:1.21.1-4.1.0.8@jar",
+          "name": "TerraBlender-neoforge-1.21.1-4.1.0.8",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 120364,
+            "url": "https://raw.githubusercontent.com/louyou1/nebula-eclipse/main/servers/eclipse-1.21.1/neoforgemods/required/TerraBlender-neoforge-1.21.1-4.1.0.8.jar",
+            "MD5": "9510cef4ca24d7f6bc3144dbf6693f7d"
+          }
+        },
+        {
+          "id": "eclipse.neoforge:voicechat-neoforge:1.21.1-2.6.22@jar",
+          "name": "voicechat-neoforge-1.21.1-2.6.22",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 4918442,
+            "url": "https://raw.githubusercontent.com/louyou1/nebula-eclipse/main/servers/eclipse-1.21.1/neoforgemods/required/voicechat-neoforge-1.21.1-2.6.22.jar",
+            "MD5": "f2c1f0eb15d2fb2a8cf8a0040282df51"
+          }
+        },
+        {
+          "id": "eclipse.neoforge:walkers:5.8.13@jar",
+          "name": "walkers-5.8.13",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 1147028,
+            "url": "https://raw.githubusercontent.com/louyou1/nebula-eclipse/main/servers/eclipse-1.21.1/neoforgemods/required/walkers-5.8.13.jar",
+            "MD5": "d132f321a07f6d4f3aae63a6a4462e9b"
+          }
+        },
+        {
+          "id": "eclipse.neoforge:weaponsofmiracles:2.0.178@jar",
+          "name": "WeaponsOfMiracles-2.0.178",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 20941584,
+            "url": "https://raw.githubusercontent.com/louyou1/nebula-eclipse/main/servers/eclipse-1.21.1/neoforgemods/required/WeaponsOfMiracles-2.0.178.jar",
+            "MD5": "1d9ae30fb34bb45c11e58e33433ca860"
+          }
+        },
+        {
+          "id": "eclipse.neoforge:wind_spellbooks:1.0.5@jar",
+          "name": "wind_spellbooks-1.0.5",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 459532,
+            "url": "https://raw.githubusercontent.com/louyou1/nebula-eclipse/main/servers/eclipse-1.21.1/neoforgemods/required/wind_spellbooks-1.0.5.jar",
+            "MD5": "50db353c60a9a788d4bdc13566751ebf"
+          }
+        },
+        {
+          "id": "eclipse.neoforge:womplus:21.17-1.0.1@jar",
+          "name": "womplus-21.17-1.0.1",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 8971002,
+            "url": "https://raw.githubusercontent.com/louyou1/nebula-eclipse/main/servers/eclipse-1.21.1/neoforgemods/required/womplus-21.17-1.0.1.jar",
+            "MD5": "2bbd080c58ebe64c9f514a65de3e29c0"
+          }
+        },
+        {
+          "id": "eclipse.neoforge:worldedit-mod:7.3.8@jar",
+          "name": "worldedit-mod-7.3.8",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 6222854,
+            "url": "https://raw.githubusercontent.com/louyou1/nebula-eclipse/main/servers/eclipse-1.21.1/neoforgemods/required/worldedit-mod-7.3.8.jar",
+            "MD5": "f5d6f09ca5c4b1958780d01a099b779d"
+          }
+        },
+        {
+          "id": "eclipse.neoforge:zcraft_decorations:1.21.1-1.0.0@jar",
+          "name": "Zcraft_Decorations-1.21.1-1.0.0",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 76987949,
+            "url": "https://raw.githubusercontent.com/louyou1/nebula-eclipse/main/servers/eclipse-1.21.1/neoforgemods/required/Zcraft_Decorations-1.21.1-1.0.0.jar",
+            "MD5": "2312eda9aaa89fecf9bfebcc0140e5f7"
+          }
+        },
+        {
+          "id": "Excalibur_BWG_0.1_1.21.1.zip",
+          "name": "Excalibur_BWG_0.1_1.21.1.zip",
+          "type": "File",
+          "artifact": {
+            "size": 728592,
+            "url": "https://raw.githubusercontent.com/louyou1/nebula-eclipse/main/servers/eclipse-1.21.1/files/resourcepacks/Excalibur_BWG_0.1_1.21.1.zip",
+            "MD5": "38c81f125d8fc4f6be5e9ee8f89ae06a",
+            "path": "resourcepacks/Excalibur_BWG_0.1_1.21.1.zip"
+          }
+        },
+        {
+          "id": "Excalibur_V26.3_01.zip",
+          "name": "Excalibur_V26.3_01.zip",
+          "type": "File",
+          "artifact": {
+            "size": 20792055,
+            "url": "https://raw.githubusercontent.com/louyou1/nebula-eclipse/main/servers/eclipse-1.21.1/files/resourcepacks/Excalibur_V26.3_01.zip",
+            "MD5": "418b0ba5cb8c9e2794cecee0cca1f942",
+            "path": "resourcepacks/Excalibur_V26.3_01.zip"
+          }
+        },
+        {
+          "id": "ComplementaryReimagined_r5.9.3.zip",
+          "name": "ComplementaryReimagined_r5.9.3.zip",
+          "type": "File",
+          "artifact": {
+            "size": 553397,
+            "url": "https://raw.githubusercontent.com/louyou1/nebula-eclipse/main/servers/eclipse-1.21.1/files/shaderpacks/ComplementaryReimagined_r5.9.3.zip",
+            "MD5": "54cd249cd1e95a4e19f0ea2cb4369e71",
+            "path": "shaderpacks/ComplementaryReimagined_r5.9.3.zip"
           }
         }
       ]
