@@ -821,16 +821,6 @@
           }
         },
         {
-          "id": "eclipse.neoforge:epic-parcool:21.1.0-mc1.21.1-neoforge@jar",
-          "name": "epic-parcool-21.1.0-mc1.21.1-neoforge",
-          "type": "ForgeMod",
-          "artifact": {
-            "size": 401240,
-            "url": "https://raw.githubusercontent.com/louyou1/nebula-eclipse/main/servers/eclipse-1.21.1/neoforgemods/required/epic-parcool-21.1.0-mc1.21.1-neoforge.jar",
-            "MD5": "d41a239365a0073b898d9fbf3aaef055"
-          }
-        },
-        {
           "id": "eclipse.neoforge:epicfightcompat:1.2.0-mc1.21.1-neoforge@jar",
           "name": "epicfightcompat-1.2.0-mc1.21.1-neoforge",
           "type": "ForgeMod",
