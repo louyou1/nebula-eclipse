@@ -771,6 +771,16 @@
           }
         },
         {
+          "id": "eclipse.neoforge:epic-x-parcool-neoforge:21.0.0-1.21.1@jar",
+          "name": "epic x parcool-neoforge-21.0.0-1.21.1",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 387088,
+            "url": "https://raw.githubusercontent.com/louyou1/nebula-eclipse/main/servers/eclipse-1.21.1/neoforgemods/required/epic%20x%20parcool-neoforge-21.0.0-1.21.1.jar",
+            "MD5": "676915bb0949b7a67eb3e1b619d76453"
+          }
+        },
+        {
           "id": "eclipse.neoforge:epic-fight:21.18.0-mc1.21.1-neoforge@jar",
           "name": "epic-fight-21.18.0-mc1.21.1-neoforge",
           "type": "ForgeMod",
@@ -1081,13 +1091,13 @@
           }
         },
         {
-          "id": "eclipse.neoforge:parcool:1.21.1-4.0.2.0@jar",
-          "name": "ParCool-1.21.1-4.0.2.0",
+          "id": "eclipse.neoforge:parcool:1.21.1-3.4.3.1-NF@jar",
+          "name": "ParCool-1.21.1-3.4.3.1-NF",
           "type": "ForgeMod",
           "artifact": {
-            "size": 1265497,
-            "url": "https://raw.githubusercontent.com/louyou1/nebula-eclipse/main/servers/eclipse-1.21.1/neoforgemods/required/ParCool-1.21.1-4.0.2.0.jar",
-            "MD5": "28cfa616ab55e33e539e3c387f186c5d"
+            "size": 1133660,
+            "url": "https://raw.githubusercontent.com/louyou1/nebula-eclipse/main/servers/eclipse-1.21.1/neoforgemods/required/ParCool-1.21.1-3.4.3.1-NF.jar",
+            "MD5": "decae928ac6dc3f1692afb7f2e8d5d26"
           }
         },
         {
