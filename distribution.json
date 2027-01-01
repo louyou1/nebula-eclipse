@@ -531,26 +531,6 @@
           }
         },
         {
-          "id": "eclipse.neoforge:xaerominimap-neoforge:1.21.1-26.6.0@jar",
-          "name": "xaerominimap-neoforge-1.21.1-26.6.0",
-          "type": "ForgeMod",
-          "artifact": {
-            "size": 2186351,
-            "url": "https://raw.githubusercontent.com/louyou1/nebula-eclipse/main/servers/eclipse-1.21.1/neoforgemods/required/xaerominimap-neoforge-1.21.1-26.6.0.jar",
-            "MD5": "df7a17ba8e9140f9db5a9225a4de2ae6"
-          }
-        },
-        {
-          "id": "eclipse.neoforge:xaeroworldmap-neoforge:1.21.1-1.47.0@jar",
-          "name": "xaeroworldmap-neoforge-1.21.1-1.47.0",
-          "type": "ForgeMod",
-          "artifact": {
-            "size": 1427078,
-            "url": "https://raw.githubusercontent.com/louyou1/nebula-eclipse/main/servers/eclipse-1.21.1/neoforgemods/required/xaeroworldmap-neoforge-1.21.1-1.47.0.jar",
-            "MD5": "2a41efd48f6503926b089a00e624f1d0"
-          }
-        },
-        {
           "id": "eclipse.neoforge:sophisticatedbackpacks:1.21.1-3.26.21.2249@jar",
           "name": "sophisticatedbackpacks-1.21.1-3.26.21.2249",
           "type": "ForgeMod",
